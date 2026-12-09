@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_vida">
+
+    <fragment
+        android:id="@+id/nav_vida"
+        android:name="es.studium.gaudiapp.VidaFragment"
+        android:label="@string/menu_vida"
+        tools:layout="@layout/fragment_vida" />
+
+    <fragment
+        android:id="@+id/nav_sagrada"
+        android:name="es.studium.gaudiapp.SagradaFragment"
+        android:label="@string/menu_sagrada"
+        tools:layout="@layout/fragment_sagrada" />
+
+    <fragment
+        android:id="@+id/nav_otras"
+        android:name="es.studium.gaudiapp.OtrasFragment"
+        android:label="@string/menu_otras"
+        tools:layout="@layout/fragment_otras" />
+
+    <fragment
+        android:id="@+id/nav_legado"
+        android:name="es.studium.gaudiapp.LegadoFragment"
+        android:label="@string/menu_legado"
+        tools:layout="@layout/fragment_legado" />
+</navigation>

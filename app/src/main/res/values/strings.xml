@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">GaudiApp</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="fab_content_description">Represents a view to invoke an action</string>
+    <string name="image_view_item_transform_content_description">Avatar</string>
+
+    <string name="menu_vida">Vida</string>
+    <string name="menu_sagrada">Sagrada Familia</string>
+    <string name="menu_otras">Otras obras</string>
+    <string name="menu_legado">Legado</string>
+
+    <string name="menuAlta">Alta</string>
+    <string name="menuBaja">Baja</string>
+    <string name="menuModificacion">Modificación</string>
+    <string name="mensajeAlta">Elegiste Alta</string>
+    <string name="mensajeBaja">Elegiste Baja</string>
+    <string name="mensajeModificacion">Elegiste Modificación</string>
+
+    <string name="descripcion_imagen">Imagen de Antoni Gaudí</string>
+
+    <string name="texto_vida">Antoni Gaudí nació en 1852 en el Baix Camp, en la provincia de Tarragona (Reus y Riudoms se disputan su cuna). De salud delicada desde niño, pasó mucho tiempo observando la naturaleza, que sería la gran fuente de inspiración de toda su obra. Se trasladó a Barcelona para estudiar en la Escuela de la Llotja y después en la Escuela Provincial de Arquitectura, donde obtuvo el título en 1878. Durante su juventud compaginó los estudios con trabajos para arquitectos y maestros de obras, y mostró un gran interés por la geometría, el dibujo y los oficios artesanales.</string>
+    <string name="desc_gaudi">Imagen de Antoni Gaudí</string>
+
+    <string name="texto_sagrada">En 1883 Gaudí se hizo cargo de las obras del Templo Expiatorio de la Sagrada Familia, que había comenzado el arquitecto Francisco de Paula del Villar. Cambió por completo el proyecto original y diseñó un templo de inspiración orgánica, con formas inspiradas en la naturaleza y un profundo simbolismo religioso. A partir de 1914 se dedicó casi en exclusiva a esta obra, hasta el punto de vivir en el propio taller del templo. En vida solo pudo ver terminados la cripta, el ábside y parte de la fachada del Nacimiento, con el campanario de San Bernabé.</string>
+
+    <string name="texto_otras">Además de la Sagrada Familia, Gaudí dejó numerosas obras arquitectónicas, sobre todo en Barcelona. Entre las más conocidas están la Casa Vicens, el Palau Güell, el Parque Güell, la Casa Batlló y la Casa Milà, conocida como La Pedrera. También destaca la cripta de la Colonia Güell. En ellas combinó la arquitectura con la cerámica, el hierro forjado, la carpintería y la vidriería, y desarrolló un estilo personal ligado al modernismo catalán.</string>
+
+    <string name="texto_legado">Gaudí murió en Barcelona en 1926, tras ser atropellado por un tranvía, y fue enterrado en la cripta de la Sagrada Familia. Tras su muerte, las obras continuaron bajo la dirección de sus discípulos, aunque se vieron muy afectadas por la Guerra Civil, cuando se destruyeron parte de sus planos y maquetas. Los arquitectos posteriores reconstruyeron y reinterpretaron su proyecto, y el templo fue consagrado como basílica en 2010. Hoy las obras continúan, y varias de sus creaciones han sido declaradas Patrimonio de la Humanidad por la UNESCO.</string>
+</resources>
